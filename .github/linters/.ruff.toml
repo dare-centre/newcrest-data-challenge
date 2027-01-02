@@ -1,0 +1,2 @@
+# Align Python Ruff's line length limit with Python Black's.
+line-length = 88
